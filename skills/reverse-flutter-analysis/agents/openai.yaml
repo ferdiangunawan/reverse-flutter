@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reverse Flutter Analysis"
+  short_description: "Run authorized Flutter APK reverse-engineering workflows."
+  default_prompt: "Use this skill to analyze an authorized Flutter APK end to end with apktool, MobSF, Blutter, reFlutter, Frida, objection, and Burp Suite."

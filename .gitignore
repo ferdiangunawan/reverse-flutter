@@ -1,0 +1,22 @@
+# Case data can contain proprietary code, tokens, screenshots, and traffic captures.
+cases/**
+!cases/.gitkeep
+
+reports/**
+!reports/.gitkeep
+
+.env
+*.apk
+*.apks
+*.aab
+*.ipa
+*.keystore
+*.jks
+*.p12
+*.pcap
+*.har
+*.log
+
+.DS_Store
+__pycache__/
+
